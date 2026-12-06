@@ -3461,6 +3461,108 @@ Author: JKClub
 Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 Name: JKClub
 
+Package: com.jkclub.app
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.5_iphoneos-arm64e.deb
+Size: 1173042
+MD5sum: 53e16be2f8b135c12f1626571d632f95
+SHA1: db09c4c3ad7811115d5b285806fbf24ec5952fbe
+SHA256: a8f9c9686923fc9345744917c0f948a0ed222b6ce532e27d61b146f5cb90981f
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
+Package: com.jkclub.app
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.5_iphoneos-arm64.deb
+Size: 1174254
+MD5sum: a168c3808aae87e9db2e4bb5439bbe99
+SHA1: 360a9483ae47bdf3f13a803481bab5b02cdd5ec4
+SHA256: 047755de3bf1bc5349cc15fbeb5997177e8b49a90d052b79c8b5f8037a647f7d
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
+Package: com.jkclub.app
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.6_iphoneos-arm64e.deb
+Size: 1188858
+MD5sum: e25d018c01675d39ead119ad9115972a
+SHA1: 06223fe90177aed8ceeec98f98dcb4fd713c2239
+SHA256: 5d4ee66005e666aa3d141f0d43b89758d314afa570ccbba997268234f41a71e0
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
+Package: com.jkclub.app
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.6_iphoneos-arm64.deb
+Size: 1188756
+MD5sum: 934ea14da7927edd9087ccb65f0f42dd
+SHA1: 5f442e4ef90144e3733ff8fbbbe1832b93c272ae
+SHA256: 61a375f2516a283f43a4cc1d8588b4b4daa2f51ae13717d89be53f449245af6c
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
+Package: com.jkclub.app
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.7_iphoneos-arm64e.deb
+Size: 1188958
+MD5sum: 8bb1e623484cdd161531b7d5de42e149
+SHA1: 588b0be0e267041226083fa2ab04bb603560790c
+SHA256: 22ffc67a0f48fb58734117346f2eb4cbbdff86df5ff27190491878fda9efc8a5
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
+Package: com.jkclub.app
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.jkclub.app_1.0.7_iphoneos-arm64.deb
+Size: 1188462
+MD5sum: 9b0293fef796d063f59f2690e74e4c2a
+SHA1: 5a48b5d9c3104383b5c36e43068cf16fd0bd80c4
+SHA256: d486370aa6fc1cf03d903e03defd27276dc639662192391edb433c25c05e9e0c
+Section: Utilities
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
 Package: com.lhyee.wcfix
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -7773,6 +7875,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: AAAAAA插件配置说明（必看）
 
+Package: com.wkk.aaaaaaaaaa0000
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Depends: sudo
+Filename: ./debs/com.wkk.aaaaaaaaaa0000_1.0-1_iphoneos-arm64.deb
+Size: 904
+MD5sum: 69b7e5e46efcaa55022767779d1c8cb7
+SHA1: cffa02fd37ad286f681831bc43ad567431cd1fe3
+SHA256: 4331ae98fb4851545b7fd9f3dc5e481806bf4950ffa1cbb6f6b246571c788c4a
+Section: 插件配置
+Description: 别满世界找破解版啦。
+Tag: cydia::commercial
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 免费了之前的几个插件
+
 Package: com.wkk.actionbarreborn
 Version: 1.0-1
 Architecture: iphoneos-arm64
@@ -10689,19 +10808,36 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KBApp
 
-Package: com.wkk.copylogx111
-Version: 1.0-4
+Package: com.wkk.copylogx
+Version: 1.2-3
 Architecture: iphoneos-arm64
 Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.copylogx111_1.0-4_iphoneos-arm64.deb
-Size: 1020
-MD5sum: 3bda453abb5cc43503dcb40ec1ee512b
-SHA1: dace5bab227e22d4ede9d73a4688854e1be688d6
-SHA256: 3f152db82cc6944254679819922db8340d9c6574465b386d3e34cead69a037ab
-Section: 插件配置
-Description: 一款可以拷贝文件/图片/文本/屏蔽越狱使用且支持 iOS15-17 Dopamine/relaxin 越狱的剪贴板，诸多功能自定义程度高，付费群使用。联系微信：chn137
-Tag: cydia::commercial
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.wkk.copylogx_1.2-3_iphoneos-arm64.deb
+Size: 264238
+MD5sum: 52d2986bf9e7bc51b71ad4d7b819b14c
+SHA1: fe9c98dbf7a90458df9e3b45722ab949efc05de1
+SHA256: 17634c76019c1f59b04db22e4133fed6eaf3077b5e75b6382b5324228efcb226
+Section: Tweaks
+Description: cool！
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: CopylogX
+
+Package: com.wkk.copylogx
+Version: 1.2-3
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
+Size: 260812
+MD5sum: d62b5cb341bbea00671dcaa88e787552
+SHA1: afbe3e4bfeb4f51b2d7b47744b0f14c9ff78b292
+SHA256: a065e673bc600f07837af2dd7175c37ee5fbe0235fe89e80b9e735b647ff6ac5
+Section: Tweaks
+Description: cool！
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: CopylogX
@@ -15882,19 +16018,104 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2026/02/07/dacca7f3b761a15a509e6ea110815a1b.png
 Name: 口袋记账NoAds
 
-Package: com.wkk.keyboardx111
+Package: com.wkk.keyboardcatx
+Version: 1.0-4
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-4_iphoneos-arm64e.deb
+Size: 177660
+MD5sum: 8635340520dd7d284dea1ea9a658c41f
+SHA1: 433dc5307298557377a84143ae420f32b85d4d34
+SHA256: 51966e727ca7125564d7e880b3e70a6706cfa9e71fc9fcd8ae2f353659b7a64e
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardcatx
 Version: 1.0-4
 Architecture: iphoneos-arm64
 Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.keyboardx111_1.0-4_iphoneos-arm64.deb
-Size: 1032
-MD5sum: f28e0677cf2b6890615969aa66c83cfe
-SHA1: 6371e9cfb84276ae17a24648e30395156e9c3282
-SHA256: 1c5f017f66d4a03b2235bf75e1e66b35da44364d170afdebec5548ccb2f1016f
-Section: 插件配置
-Description: 一款仅支持15-17Dopamine/relaxin 越狱的使用的键盘多功能调整插件，诸多功能自定义程度高，并且支持所有三方输入法候选词颜色渐变，付费群使用。联系微信：chn137
-Tag: cydia::commercial
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-4_iphoneos-arm64.deb
+Size: 179986
+MD5sum: 13cedb04246f73577fdbaa52983328c5
+SHA1: c26af8c2e43dfd9ac3f52236b4ad06c3e9d4c598
+SHA256: 42ace5fe5eff3a0deb4ddf31d95086704805e39cd93d593b7b38f0b4b0096d3a
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-5
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e.deb
+Size: 179984
+MD5sum: 7a9e61ec2a6b709d8b6e41ea61cf0b9a
+SHA1: 4d740cf116a1bb446760140772e6a0b4422cba06
+SHA256: 6fa50950647a0803bb95fe43a4328aa29414704449230724e7c9ca5d5c6c8898
+Section: Tweaks
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-5
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64.deb
+Size: 182166
+MD5sum: b3c7258239133f4bb3cd6a57b8c3e937
+SHA1: 9d9cfbc017de3311bb63afba6a509611bbe7e352
+SHA256: 28e9040805d9fbf170b397675a0f904a33d9a241d07d2f096d1c5fdf5fc7812d
+Section: Tweaks
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardx
+Version: 1.2-2end
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e.deb
+Size: 74690
+MD5sum: b7c8d55361ef678c9d35ef23fb889293
+SHA1: 0b18b3affd9131557b7fb8f150cea0a044bf8b17
+SHA256: 2ef078ed6d92acb042be635bc4716674354dfd9587992722594228c82f252117
+Section: Tweaks
+Description: 键盘调整。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyboardX
+
+Package: com.wkk.keyboardx
+Version: 1.2-2end
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 604
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64.deb
+Size: 76372
+MD5sum: a65a758180f0a69a4ffb194af4ecf241
+SHA1: 70dbbc64a2106eb684eefd5245180fd37dbed54c
+SHA256: d5b97e164a5ae05ade5c67701cff6075af7cd743bc3b3891ffee5fdaf7c09d31
+Section: Tweaks
+Description: 键盘调整。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KeyboardX
@@ -17792,6 +18013,40 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/onesett.png
 Name: OneSettings
 Sponsor: wkk
 
+Package: com.wkk.onestepx
+Version: 1.2-3
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.wkk.onestepx_1.2-3_iphoneos-arm64.deb
+Size: 159264
+MD5sum: 1b9a184d53b92245ade89c5dc70732e6
+SHA1: 9557b8598b8a353997e75bb4f3c8e5f70bcbc657
+SHA256: c4dd24a83292fb1166571773c7868c01d06112d8c5d5136d5a605e9763420172
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: OneStepX
+
+Package: com.wkk.onestepx
+Version: 1.2-3
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.wkk.onestepx_1.2-3_iphoneos-arm64e.deb
+Size: 156888
+MD5sum: aee916f27bbe960e5cf15f6a968c0025
+SHA1: bbcb95d3dcf8441e06a8f4f4a70e6314374415ad
+SHA256: 1cdbc569f31140743a7d942cf625454085a08d778d12ab2ddbc3441901c8ab9c
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: OneStepX
+
 Package: com.wkk.pancake
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -19049,23 +19304,6 @@ Description: 精简汽水音乐底栏，去掉“听抖音”“福利”按钮�
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/05/24/565d1c832919445be395db0b02f6a39c.png
 Name: 汽水音乐NoBottombar
-
-Package: com.wkk.qugg111
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.qugg111_1.0-4_iphoneos-arm64.deb
-Size: 984
-MD5sum: 78903f5f093d10ba4f4ef61b8b922480
-SHA1: a629d56c524fe8221c49f54ddeee7069b3658a4a
-SHA256: 65bff9e128f3fbc8552522ba4337b81a50b27674bf183beb9386ddb2511bd391
-Section: 插件配置
-Description: 付费群可用，涵盖市面上全部主流 app 去开屏广告/去应用内广告（别拿单纯去开屏广告比 没得比 去广告不止开屏广告）联系微信：chn137
-Tag: cydia::commercial
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: 去广告200+
 
 Package: com.wkk.quickprefs
 Version: 1.3.3-1
@@ -20682,19 +20920,38 @@ Author: MiRO <tweaks_support@miro92.com>
 Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
 Name: SwipeExtenderX
 
-Package: com.wkk.systemx111
-Version: 1.0-4
+Package: com.wkk.systembox
+Version: 1.5-8end
 Architecture: iphoneos-arm64
 Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.systemx111_1.0-4_iphoneos-arm64.deb
-Size: 980
-MD5sum: 65f614e55453b46955a4ad5ad4b95735
-SHA1: 761d8f27482723129d3ae2b8c9c2e8cbe002c6d1
-SHA256: db76c2b21e3a5ca53879f916c621d60ed671d54d29a3078cc32718a10fa962eb
-Section: 插件配置
-Description: 一款仅支持15-17Dopamine/relaxin 越狱的使用的系统军刀插件，诸多功能自定义程度高，付费群使用。联系微信：chn137
-Tag: cydia::commercial
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: ./debs/com.wkk.systembox_1.5-8end_iphoneos-arm64.deb
+Size: 596708
+MD5sum: f2bace1bebc75ba724e55d5c004c97bd
+SHA1: 6febd927f3fba89b1cabaab13cad0fc7dcc8d687
+SHA256: 94b8bbdb8599dadd6e3cbb0bbca58092ac1aaed33993ac6fdd4c0139c2570b6e
+Section: Tweaks
+Description: 系统军刀不支持15系统。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SystemX
+
+Package: com.wkk.systembox
+Version: 1.5-8end
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: ./debs/com.wkk.systembox_1.5-8end_iphoneos-arm64e.deb
+Size: 590900
+MD5sum: ad6ad0008ec904674c6fdd0d41d91a23
+SHA1: 67ca39b87a7fa5415636cb7754eca19bc47d6a0f
+SHA256: 13a1052b26b2cee2ae4f2c2d76e2ee86a6dcf5095bd6b242e6087a791bbd055a
+Section: Tweaks
+Description: 系统军刀不支持15系统。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SystemX
@@ -22741,6 +22998,40 @@ Size: 3426594
 MD5sum: c6300c130f421bd0a049dcc985028732
 SHA1: 6e3a194919a37bdc5df716e5160afd9fffb8c4ca
 SHA256: 451515cbfa2a1ddc4158b0c7399c5ae511d6bc8cae711e89092f5d07f80a01b2
+Section: 微信插件
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
+Package: com.wkk.wechatx
+Version: 2.6-2
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 10180
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.wechatx_2.6-2_iphoneos-arm64.deb
+Size: 3502688
+MD5sum: f5b669b7522c045ca84b72e223579ed3
+SHA1: 062c7197102611c1e7f41a19d8ea3eb3a1c00149
+SHA256: e5b92a44bf82f8ee704a6bae8f8b808980be3f1b27d1da40b80e5b7cf860cd56
+Section: 微信插件
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
+Package: com.wkk.wechatx
+Version: 2.6-2
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 10376
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.wechatx_2.6-2_iphoneos-arm64e.deb
+Size: 3520392
+MD5sum: 34d0caf74d2277dc44626bc97ffdc2ca
+SHA1: 28188fab1e51a543efa1dc2e13b48b6d0cbafb24
+SHA256: 078475eae85ebb7af20e872c1e977ed39eb5324dd965401971ebba82ac42353c
 Section: 微信插件
 Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
 Author: wkk
